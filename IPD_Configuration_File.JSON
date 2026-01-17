@@ -1,0 +1,33 @@
+{
+    "api_keys": [
+        "⁠01d13db23f524195a337a50521ca6549",
+        "⁠100d454904c0443f91eff38196b46022",
+        "⁠4bb72acf1f734192a487d78669302b20",
+        "⁠49bcb80540034566879d700eea403d40",
+        "⁠c4f20b7f8e0349b7b5127361aff267ca",
+        "⁠d968da6ffde44a22ba6d426ecf4d2be9",
+        "⁠ef784514aeef47b9abf4050b9d58526f",
+        "15d14b9da8624679bd7a7c9f7b4b13c0",
+        "7c212c1c88ac475198d7c1f5361fd7eb",
+        "a1342269510843b0a239ede691489be4",
+        "ab53062604604028b1b2ed8bf9d8424f"
+     ],
+    "bse_monthly_price_url": "https://www.bseindia.com/markets/equity/EQReports/StockPrcHistori.aspx?expandable=7&scripcode=500520&flag=sp&Submit=G",
+    "balance_sheet_file_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Quarterly_BS_Items.xlsx",
+    "constants_file_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Constant_Items.xlsx",
+    "downloads_directory": "C:\\Users\\DELL\\Downloads\\",
+    "driver_path": "C:\\Users\\DELL\\Downloads\\chromedriver.exe",
+    "equity_file_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Quarterly_Equity.xlsx",
+    "exog_file_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Quarterly_Exogenous_Variables.xlsx",
+    "index_level_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\BSE_Auto_Index_Levels.csv",
+    "include_keywords": [
+        "BSE SENSEX",
+        "Indian Stock Markets",
+        "NIFTY",
+        "NIFTY Auto",
+        "S&P BSE Auto"
+     ],
+    "news_url": "https://newsapi.org/v2/everything",
+    "profit_loss_file_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Quarterly_PnL_Items.xlsx",
+    "stock_price_path": "C:\\Users\\DELL\\Desktop\\Projects\\IPD\\Datasets\\Mahindra_Mahindra_Stock_Price.csv"
+}
